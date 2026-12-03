@@ -485,7 +485,8 @@ body {
 .social-button {
     width: 60px;
     height: 60px;
-    border: 1px solid #333333;
+    border: 2px solid #333333;
+    border-radius: 10px;
     display: flex;
     justify-content: center;
     align-items: center;
@@ -494,8 +495,12 @@ body {
     transition: all 0.2s ease;
 }
 
+.social-button img{
+    width: 40px;
+}
+
 .social-button:hover {
     color: #fe6d73;
-    border-color: #fe6d73;
+    border-color: #000000;
     transform: translateY(-4px);
 }
